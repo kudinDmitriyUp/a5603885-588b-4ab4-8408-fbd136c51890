@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
@@ -315,7 +315,7 @@ export default function LandingPage() {
       
       <div id="footer" data-section="footer">
         <FooterSocial
-          brandName="1USE"
+          logoText="1USE"
           copyrightText="© 2025 1USE. All rights reserved."
           columns={[
             {
